@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1793358625396,
+      "tag": "0000_felix_creative_hub_init",
+      "breakpoints": true
+    }
+  ]
+}

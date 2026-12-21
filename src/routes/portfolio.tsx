@@ -11,7 +11,7 @@ import { SITE, whatsappLink, telLink } from "@/lib/site";
 
 export const Route = createFileRoute("/portfolio")({ staticData: { sitemap: true },
   component: PortfolioPage,
-  head: () => ({
+  head: () => ({ links: [{ rel: "canonical", href: "https://felixcreativeshub.co.ke/portfolio/" }],
     meta: [
       {
         title: "Portfolio | Felix Creative Hub Design & Print Work in Nairobi",
@@ -28,7 +28,7 @@ export const Route = createFileRoute("/portfolio")({ staticData: { sitemap: true
           "Explore print, design, branding and video projects from Felix Creative Hub in Nairobi, Kenya.",
       },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:card", content: "summary_large_image" }, { property: "og:url", content: "https://felixcreativeshub.co.ke/portfolio/" }, { property: "og:image", content: "https://felixcreativeshub.co.ke/favicon.png" }, { name: "twitter:title", content: "Nairobi Design & Print Portfolio — Felix Creative Hub" }, { name: "twitter:description", content: "Explore print, design, branding and video projects from Felix Creative Hub in Nairobi, Kenya." }, { name: "twitter:image", content: "https://felixcreativeshub.co.ke/favicon.png" },
     ],
   }),
 });

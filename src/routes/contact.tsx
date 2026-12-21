@@ -18,7 +18,7 @@ import { SITE, SOCIALS, whatsappLink, telLink } from "@/lib/site";
 
 export const Route = createFileRoute("/contact")({ staticData: { sitemap: true },
   component: ContactPage,
-  head: () => ({
+  head: () => ({ links: [{ rel: "canonical", href: "https://felixcreativeshub.co.ke/contact/" }],
     meta: [
       {
         title: "Contact — Call, WhatsApp or Send a Message | Felix Creative Hub",
@@ -35,7 +35,7 @@ export const Route = createFileRoute("/contact")({ staticData: { sitemap: true }
           `Serving Nairobi, Kenya. Call or WhatsApp ${SITE.phoneDisplay} to request a quote from Felix Creative Hub.`,
       },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:card", content: "summary_large_image" }, { property: "og:url", content: "https://felixcreativeshub.co.ke/contact/" }, { property: "og:image", content: "https://felixcreativeshub.co.ke/favicon.png" }, { name: "twitter:title", content: "Contact Felix Creative Hub" }, { name: "twitter:description", content: "Serving Nairobi, Kenya. Call or WhatsApp 0741 447 740 or email felixlumbi435@gmail.com to request a quote." }, { name: "twitter:image", content: "https://felixcreativeshub.co.ke/favicon.png" },
     ],
   }),
 });

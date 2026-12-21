@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://felixcreativehub.lovable.app/sitemap.xml
+Sitemap: https://felixcreativeshub.co.ke/sitemap.xml

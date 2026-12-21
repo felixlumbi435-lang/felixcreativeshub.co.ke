@@ -20,7 +20,7 @@ import { SERVICES, SITE, whatsappLink, telLink } from "@/lib/site";
 
 export const Route = createFileRoute("/services")({ staticData: { sitemap: true },
   component: ServicesPage,
-  head: () => ({
+  head: () => ({ links: [{ rel: "canonical", href: "https://felixcreativeshub.co.ke/services/" }],
     meta: [
       {
         title: "Design, Printing & Digital Services in Nairobi | Felix Creative Hub",
@@ -37,7 +37,7 @@ export const Route = createFileRoute("/services")({ staticData: { sitemap: true 
           "Creative print, branding and online services for Nairobi businesses. Call or WhatsApp 0741 447740 for a quote.",
       },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:card", content: "summary_large_image" }, { property: "og:url", content: "https://felixcreativeshub.co.ke/services/" }, { property: "og:image", content: "https://felixcreativeshub.co.ke/favicon.png" }, { name: "twitter:title", content: "Nairobi Design, Print & Digital Services — Felix Creative Hub" }, { name: "twitter:description", content: "Catalogues, flyers, brochures, business cards, posters, receipt books, banners, branding, printing and digital services in Nairobi." }, { name: "twitter:image", content: "https://felixcreativeshub.co.ke/favicon.png" },
     ],
   }),
 });

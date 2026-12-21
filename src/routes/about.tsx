@@ -18,7 +18,7 @@ import aboutStudio from "@/assets/about-studio.jpg";
 
 export const Route = createFileRoute("/about")({ staticData: { sitemap: true },
   component: AboutPage,
-  head: () => ({
+  head: () => ({ links: [{ rel: "canonical", href: "https://felixcreativeshub.co.ke/about/" }],
     meta: [
       {
         title: "About Us — A Creative Studio That Helps Businesses Grow | Felix Creative Hub",
@@ -35,7 +35,7 @@ export const Route = createFileRoute("/about")({ staticData: { sitemap: true },
           "A Nairobi creative studio for print design, branding, video editing, website development and digital marketing.",
       },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:card", content: "summary_large_image" }, { property: "og:url", content: "https://felixcreativeshub.co.ke/about/" }, { property: "og:image", content: "https://felixcreativeshub.co.ke/favicon.png" }, { name: "twitter:title", content: "About Felix Creative Hub" }, { name: "twitter:description", content: "A Nairobi creative studio for print design, branding, video editing, website development and digital services." }, { name: "twitter:image", content: "https://felixcreativeshub.co.ke/favicon.png" },
     ],
   }),
 });

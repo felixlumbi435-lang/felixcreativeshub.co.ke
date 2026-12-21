@@ -94,10 +94,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "Your trusted creative partner for graphic design, branding, video editing and powerful visual communication.",
       },
-      { property: "og:type", content: "website" },
+      { property: "og:type", content: "website" }, { property: "og:site_name", content: "Felix Creative Hub" }, { property: "og:url", content: "https://felixcreativeshub.co.ke/" }, { property: "og:image", content: "https://felixcreativeshub.co.ke/favicon.png" }, { name: "twitter:title", content: "Felix Creative Hub" }, { name: "twitter:description", content: "Design, print and digital services in Nairobi, Kenya." }, { name: "twitter:image", content: "https://felixcreativeshub.co.ke/favicon.png" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [
+    scripts: [{ type: "application/ld+json", children: JSON.stringify({ "@context": "https://schema.org", "@type": "LocalBusiness", name: "Felix Creative Hub", url: "https://felixcreativeshub.co.ke/", logo: "https://felixcreativeshub.co.ke/favicon.png", image: "https://felixcreativeshub.co.ke/favicon.png", telephone: "+254741447740", email: "felixlumbi435@gmail.com", address: { "@type": "PostalAddress", addressLocality: "Nairobi", addressCountry: "KE" }, areaServed: "Nairobi, Kenya", description: "Design, print and digital services in Nairobi: branding, catalogues, flyers, business cards, posters, large format printing and video editing." }) }], links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       {
         rel: "preconnect",
